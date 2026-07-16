@@ -141,3 +141,13 @@ dist
 vite.config.js.timestamp-*
 vite.config.ts.timestamp-*
 .vite/
+
+# Expo
+.expo/
+.expo-shared/
+
+# VS Code (opcional)
+.vscode/
+
+# Claude AI config (opcional)
+.claude/
